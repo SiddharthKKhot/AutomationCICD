@@ -39,4 +39,6 @@ public class CartPage extends AbstractComponent {
 
 	}
 
+//new changes added
+
 }
